@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "question": "How do I reset my password?",
+    "answer": "Go to the login page and click 'Forgot password'. Enter your registered email and follow the reset link we send.",
+    "tags": ["password", "account", "auth"]
+  },
+  {
+    "id": 2,
+    "question": "How can I track my order?",
+    "answer": "Open Orders > Select the order > Click 'Track'. We'll show delivery status and ETA.",
+    "tags": ["order", "shipping", "tracking"]
+  },
+  {
+    "id": 3,
+    "question": "How do I request a refund?",
+    "answer": "Go to Orders > Select the order > Click 'Request refund' and choose a reason. Our team will respond within 3 business days.",
+    "tags": ["refund", "orders", "payments"]
+  },
+  {
+    "id": 4,
+    "question": "What is your support email?",
+    "answer": "Contact us at support@example.com for account-related help.",
+    "tags": ["contact", "support"]
+  }
+]
